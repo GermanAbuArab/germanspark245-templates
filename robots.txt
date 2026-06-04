@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://germanabuarab.github.io/germanspark245-templates/sitemap.xml
